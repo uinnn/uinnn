@@ -1,6 +1,6 @@
 <h1>carrara</h1>
 
-<p>👋 I'm carrara, 21, from Brazil. I write Minecraft servers, plugins and world generation, and I currently work at <a href="https://github.com/Vernearth">Vernearth</a>.</p>
+<p>👋 I'm carrara, 21, from Brazil. I currently work at <a href="https://github.com/Vernearth">Vernearth</a> and personal projects</p>
 
 <p>
   <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
