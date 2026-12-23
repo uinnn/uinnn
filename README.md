@@ -15,12 +15,12 @@
 <p>A Minecraft server based on Paper, made for many players in one place. In our tests, 60% less main thread CPU with 80 players together, and worlds 40% smaller on disk.<br>
 <sub><a href="https://github.com/uinnn/DreamServer">SEE THE CODE</a></sub></p>
 
-<img src="assets/terra.svg" width="100%" alt="Terra. World generation, Vernearth fork">
+<a href="https://github.com/Vernearth/Terra"><img src="assets/terra.svg" width="100%" alt="Terra. World generation, Vernearth fork"></a>
 
 <p>A fork of <a href="https://github.com/PolyhedralDev/Terra">Terra</a> with layered rivers, waterfalls, structures that remember what happened to them, and biome previews without a server. 31% less CPU than our previous version to generate the same chunks.<br>
-<sub>CODE COMING SOON</sub></p>
+<sub><a href="https://github.com/Vernearth/Terra">SEE THE CODE</a></sub></p>
 
-<img src="assets/paralithic.svg" width="100%" alt="Paralithic. A language for terrain, Vernearth fork">
+<a href="https://github.com/Vernearth/Paralithic"><img src="assets/paralithic.svg" width="100%" alt="Paralithic. A language for terrain, Vernearth fork"></a>
 
 <p>A fork of <a href="https://github.com/PolyhedralDev/Paralithic">Paralithic</a> that grew into a full language, with loops, 3D shapes and ready landscapes. 1.3x to 7x faster than the original 0.8.1 in our benchmark.<br>
-<sub>CODE COMING SOON</sub></p>
+<sub><a href="https://github.com/Vernearth/Paralithic">SEE THE CODE</a></sub></p>
