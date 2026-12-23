@@ -1,36 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="carrara, Kotlin and Java developer from Brazil" src="./assets/banner-light.svg" width="100%">
-</picture>
+<h1>carrara</h1>
 
-### Hi, I'm carrara
+<p>👋 I'm carrara, 21, from Brazil. I write Minecraft servers, plugins and world generation, and I currently work at <a href="https://github.com/Vernearth">Vernearth</a>.</p>
 
-I'm 21, from Brazil. I write Minecraft servers, plugins and libraries in Kotlin and Java.
+<p>
+  <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/-Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <a href="https://github.com/Vernearth"><img src="https://img.shields.io/badge/Working%20at-Vernearth-DDEFE3?style=flat-square&labelColor=1F7A55" alt="Working at Vernearth"></a>
+</p>
 
-I currently work at [**Vernearth**](https://github.com/Vernearth), on its plugins, shared libraries and world generation.
+<h3>Selected Projects</h3>
 
-## Featured projects
+<a href="https://github.com/uinnn/DreamServer"><img src="assets/dreamserver.svg" width="100%" alt="DreamServer. A lighter Minecraft server"></a>
 
-### [DreamServer](https://github.com/uinnn/DreamServer)
+<p>A Minecraft server based on Paper, made for many players in one place. In our tests, 60% less main thread CPU with 80 players together, and worlds 40% smaller on disk.<br>
+<sub><a href="https://github.com/uinnn/DreamServer">SEE THE CODE</a></sub></p>
 
-A Minecraft server based on Paper. It is lighter with many players together, keeps smaller worlds on disk and comes with tools for server owners.
+<img src="assets/terra.svg" width="100%" alt="Terra. World generation, Vernearth fork">
 
-- **60% less main thread CPU** with 80 players in one place
-- Chunks **save 5.4x and load 9x faster** with its own format
-- Worlds take **40% less disk space**
+<p>A fork of <a href="https://github.com/PolyhedralDev/Terra">Terra</a> with layered rivers, waterfalls, structures that remember what happened to them, and biome previews without a server. 31% less CPU than our previous version to generate the same chunks.<br>
+<sub>CODE COMING SOON</sub></p>
 
-### Terra and Paralithic, Vernearth forks
+<img src="assets/paralithic.svg" width="100%" alt="Paralithic. A language for terrain, Vernearth fork">
 
-[Terra](https://github.com/PolyhedralDev/Terra) generates worlds from config files, and [Paralithic](https://github.com/PolyhedralDev/Paralithic) runs its math. Our forks add a full terrain language with 3D shapes and ready landscapes, rivers and waterfalls, structures that remember what happened to them, and biome previews without a server.
-
-- Math expressions **1.3x to 7x faster** than Paralithic 0.8.1
-- Terrain noise **up to 8x faster** on our largest pack
-- **31% less CPU** to generate the same 256 chunks on a test server
-
-The code of both forks is not public yet.
-
-<sub>Numbers come from our own tests, on scenarios made to be heavy. The Terra ones compare with older versions of our fork or with the original Paralithic 0.8.1, not with Terra 7.</sub>
-
-## Tools
-
-Kotlin, Java, Gradle, Paper, Swift
+<p>A fork of <a href="https://github.com/PolyhedralDev/Paralithic">Paralithic</a> that grew into a full language, with loops, 3D shapes and ready landscapes. 1.3x to 7x faster than the original 0.8.1 in our benchmark.<br>
+<sub>CODE COMING SOON</sub></p>
