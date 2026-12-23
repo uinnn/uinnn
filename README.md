@@ -25,7 +25,7 @@
 <p>A fork of <a href="https://github.com/PolyhedralDev/Paralithic">Paralithic</a> that grew into a full language, with loops, 3D shapes and ready landscapes. 1.3x to 7x faster than the original 0.8.1 in our benchmark.<br>
 <sub><a href="https://github.com/Vernearth/Paralithic">SEE THE CODE</a></sub></p>
 
-<a href="https://github.com/Vernearth/YamlLibrary"><img src="assets/yamllibrary.svg" width="100%" alt="YamlLibrary. YAML that keeps what people wrote"></a>
+<a href="https://github.com/Vernearth/LucidYAML"><img src="assets/lucidyaml.svg" width="100%" alt="Lucid YAML. YAML that keeps what people wrote"></a>
 
 <p>A YAML engine for Kotlin, written from scratch. It saves without losing comments, and finds every problem of a file at once. In our benchmark, it reads 6x to 8x faster than <a href="https://github.com/charleskorn/kaml">KAML</a>.<br>
-<sub><a href="https://github.com/Vernearth/YamlLibrary">SEE THE CODE</a></sub></p>
+<sub><a href="https://github.com/Vernearth/LucidYAML">SEE THE CODE</a></sub></p>
