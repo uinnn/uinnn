@@ -29,3 +29,8 @@
 
 <p>A YAML engine for Kotlin, written from scratch. It saves without losing comments, and finds every problem of a file at once. In our benchmark, it reads 6x to 8x faster than <a href="https://github.com/charleskorn/kaml">KAML</a>.<br>
 <sub><a href="https://github.com/Vernearth/LucidYAML">SEE THE CODE</a></sub></p>
+
+<a href="https://github.com/uinnn/LucidScript"><img src="assets/lucidscript.svg" width="100%" alt="Lucid Script. A small language that runs tick by tick"></a>
+
+<p>A small scripting language for games, with formulas, waits and channels. It finds every mistake of a file at once, and stops a script that never ends.<br>
+<sub><a href="https://github.com/uinnn/LucidScript">SEE THE CODE</a></sub></p>
