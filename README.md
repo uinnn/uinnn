@@ -34,3 +34,13 @@
 
 <p>A small scripting language for games, with formulas, waits and channels. It finds every mistake of a file at once, and stops a script that never ends.<br>
 <sub><a href="https://github.com/uinnn/LucidScript">SEE THE CODE</a></sub></p>
+
+<a href="https://github.com/uinnn/LucidPaint"><img src="assets/lucidpaint.svg" width="100%" alt="Lucid Paint. Textures painted with words"></a>
+
+<p>Paints textures from a line of words, without any picture to start from. Bricks, rust, moss, light and movement go over each other, and the same words always give the same pixels.<br>
+<sub><a href="https://github.com/uinnn/LucidPaint">SEE THE CODE</a></sub></p>
+
+<a href="https://github.com/uinnn/LucidSound"><img src="assets/lucidsound.svg" width="100%" alt="Lucid Sound. Sounds made with words"></a>
+
+<p>Makes sounds from words, without any recording: coins, explosions, magic and the voices of creatures. It has its own writer of Ogg Vorbis, and finds the smallest file that still sounds good.<br>
+<sub><a href="https://github.com/uinnn/LucidSound">SEE THE CODE</a></sub></p>
